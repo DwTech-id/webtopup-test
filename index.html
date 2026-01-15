@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Topup Game Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+<h1>Topup Game Online</h1>
+</header>
+
+
+<main class="container">
+<form id="topupForm">
+<label>Game</label>
+<select id="game">
+<option value="">-- Pilih Game --</option>
+<option value="ml">Mobile Legends</option>
+<option value="ff">Free Fire</option>
+<option value="pubg">PUBG Mobile</option>
+</select>
+
+
+<label>User ID</label>
+<input type="text" id="userid" placeholder="Masukkan User ID">
+
+
+<label>Nominal</label>
+<select id="nominal">
+<option value="">-- Pilih Nominal --</option>
+<option value="86000">86 Diamond - Rp 86.000</option>
+<option value="172000">172 Diamond - Rp 172.000</option>
+<option value="257000">257 Diamond - Rp 257.000</option>
+</select>
+
+
+<button type="submit">Topup Sekarang</button>
+</form>
+
+
+<div id="result"></div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
